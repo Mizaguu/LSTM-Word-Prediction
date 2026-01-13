@@ -1,0 +1,1 @@
+For the task of predicting the next word, the LSTM processes a sequence (e.g., "The hotel room was..."). It maintains a memory of the context ("hotel room") so that when it reaches the final layer, it can accurately predict a relevant word like "clean" or "spacious" rather than a grammatically correct but contextually wrong word.
